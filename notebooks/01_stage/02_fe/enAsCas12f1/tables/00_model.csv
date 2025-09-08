@@ -1,0 +1,241 @@
+Model,Fold,R2
+CatBoost Regressor,0,0.49173163412576987
+CatBoost Regressor,1,0.5012983143797713
+CatBoost Regressor,2,0.48497422611928565
+CatBoost Regressor,3,0.4808326112068523
+CatBoost Regressor,4,0.45199557519958095
+CatBoost Regressor,5,0.5076416058598822
+CatBoost Regressor,6,0.4658325879540846
+CatBoost Regressor,7,0.47116875957558985
+CatBoost Regressor,8,0.4569463863518345
+CatBoost Regressor,9,0.4589117562233506
+CatBoost Regressor,Mean,0.4774934554525329
+CatBoost Regressor,Std,0.13228756555322954
+Light Gradient Boosting Machine,0,0.4522167621838005
+Light Gradient Boosting Machine,1,0.46335731352812376
+Light Gradient Boosting Machine,2,0.45705579528105755
+Light Gradient Boosting Machine,3,0.4513313638558703
+Light Gradient Boosting Machine,4,0.4293017586733136
+Light Gradient Boosting Machine,5,0.4705316142407437
+Light Gradient Boosting Machine,6,0.4381780460041329
+Light Gradient Boosting Machine,7,0.432087954009366
+Light Gradient Boosting Machine,8,0.4293017586733136
+Light Gradient Boosting Machine,9,0.4234383071948026
+Light Gradient Boosting Machine,Mean,0.4449719092257398
+Light Gradient Boosting Machine,Std,0.1174734012447073
+Extreme Gradient Boosting,0,0.4467661580737735
+Extreme Gradient Boosting,1,0.44440972086577946
+Extreme Gradient Boosting,2,0.43772137256478577
+Extreme Gradient Boosting,3,0.40657102700512243
+Extreme Gradient Boosting,4,0.408166632639171
+Extreme Gradient Boosting,5,0.4662617290749907
+Extreme Gradient Boosting,6,0.40963398296528086
+Extreme Gradient Boosting,7,0.44328320518603004
+Extreme Gradient Boosting,8,0.3753664875824692
+Extreme Gradient Boosting,9,0.40841155713324273
+Extreme Gradient Boosting,Mean,0.42544094772365293
+Extreme Gradient Boosting,Std,0.14730919862656236
+Random Forest Regressor,0,0.4235563716909474
+Random Forest Regressor,1,0.43531597719357834
+Random Forest Regressor,2,0.44687805943008657
+Random Forest Regressor,3,0.44215381938868287
+Random Forest Regressor,4,0.4113392760240626
+Random Forest Regressor,5,0.42871902220452035
+Random Forest Regressor,6,0.4319722213291035
+Random Forest Regressor,7,0.4255584566190643
+Random Forest Regressor,8,0.3948417404479927
+Random Forest Regressor,9,0.37242448899072145
+Random Forest Regressor,Mean,0.4219004621945797
+Random Forest Regressor,Std,0.13304134695650072
+Gradient Boosting Regressor,0,0.3570714214271425
+Gradient Boosting Regressor,1,0.3641428291206625
+Gradient Boosting Regressor,2,0.357211421989835
+Gradient Boosting Regressor,3,0.354682957019364
+Gradient Boosting Regressor,4,0.3407345007480164
+Gradient Boosting Regressor,5,0.37960505792204613
+Gradient Boosting Regressor,6,0.3478505426185217
+Gradient Boosting Regressor,7,0.3553871128783372
+Gradient Boosting Regressor,8,0.34219877264537346
+Gradient Boosting Regressor,9,0.327414110874898
+Gradient Boosting Regressor,Mean,0.352845575287547
+Gradient Boosting Regressor,Std,0.09746794344808964
+Bayesian Ridge,0,0.2903446228191595
+Bayesian Ridge,1,0.30983866769659335
+Bayesian Ridge,2,0.29983328701129897
+Bayesian Ridge,3,0.29899832775452106
+Bayesian Ridge,4,0.28460498941515416
+Bayesian Ridge,5,0.3212475680841802
+Bayesian Ridge,6,0.2874021572639983
+Bayesian Ridge,7,0.2956349099818897
+Bayesian Ridge,8,0.28879058156387305
+Bayesian Ridge,9,0.24637369989509839
+Bayesian Ridge,Mean,0.2929163703175362
+Bayesian Ridge,Std,0.10246950765959599
+Ridge Regression,0,0.29
+Ridge Regression,1,0.31048349392520047
+Ridge Regression,2,0.3003331483536241
+Ridge Regression,3,0.2991655060330318
+Ridge Regression,4,0.28390139133156783
+Ridge Regression,5,0.32218007387174025
+Ridge Regression,6,0.2870540018881465
+Ridge Regression,7,0.29546573405388316
+Ridge Regression,8,0.28809720581775866
+Ridge Regression,9,0.24433583445741233
+Ridge Regression,Mean,0.29274562336608895
+Ridge Regression,Std,0.10488088481701516
+Linear Regression,0,0.28565713714171403
+Linear Regression,1,0.3109662361093242
+Linear Regression,2,0.29832867780352595
+Linear Regression,3,0.2956349099818897
+Linear Regression,4,0.2765863337187866
+Linear Regression,5,0.32233522922572394
+Linear Regression,6,0.28089143810376277
+Linear Regression,7,0.29393876913398137
+Linear Regression,8,0.2853068523537421
+Linear Regression,9,0.24269322199023194
+Linear Regression,Mean,0.29
+Linear Regression,Std,0.10723805294763608
+Huber Regressor,0,0.2872281323269014
+Huber Regressor,1,0.3069201850644561
+Huber Regressor,2,0.2978254522367086
+Huber Regressor,3,0.2944486372867091
+Huber Regressor,4,0.2760434748368452
+Huber Regressor,5,0.31859064644147983
+Huber Regressor,6,0.27
+Huber Regressor,7,0.2896549671592048
+Huber Regressor,8,0.28053520278211075
+Huber Regressor,9,0.22360679774997896
+Huber Regressor,Mean,0.28548204847240394
+Huber Regressor,Std,0.11489125293076058
+K Neighbors Regressor,0,0.32155870381627055
+K Neighbors Regressor,1,0.30298514815086236
+K Neighbors Regressor,2,0.2913760456866693
+K Neighbors Regressor,3,0.27982137159266446
+K Neighbors Regressor,4,0.25787593916455254
+K Neighbors Regressor,5,0.3209361307176242
+K Neighbors Regressor,6,0.27037011669191546
+K Neighbors Regressor,7,0.33999999999999997
+K Neighbors Regressor,8,0.16970562748477142
+K Neighbors Regressor,9,0.23643180835073777
+K Neighbors Regressor,Mean,0.2830194339616981
+K Neighbors Regressor,Std,0.1562049935181331
+Orthogonal Matching Pursuit,0,0.2085665361461421
+Orthogonal Matching Pursuit,1,0.2197726097583591
+Orthogonal Matching Pursuit,2,0.24145392935299273
+Orthogonal Matching Pursuit,3,0.2211334438749598
+Orthogonal Matching Pursuit,4,0.1876166303929372
+Orthogonal Matching Pursuit,5,0.2619160170741759
+Orthogonal Matching Pursuit,6,0.2224859546128699
+Orthogonal Matching Pursuit,7,0.20952326839756963
+Orthogonal Matching Pursuit,8,0.22956480566497992
+Orthogonal Matching Pursuit,9,0.17972200755611428
+Orthogonal Matching Pursuit,Mean,0.2193171219946131
+Orthogonal Matching Pursuit,Std,0.1
+AdaBoost Regressor,0,0.13564659966250536
+AdaBoost Regressor,1,0.15231546211727817
+AdaBoost Regressor,2,0.17349351572897473
+AdaBoost Regressor,3,0.13453624047073712
+AdaBoost Regressor,4,0.13820274961085252
+AdaBoost Regressor,5,0.18303005217723128
+AdaBoost Regressor,6,0.16999999999999998
+AdaBoost Regressor,7,0.1746424919657298
+AdaBoost Regressor,8,0.16309506430300091
+AdaBoost Regressor,9,0.12727922061357855
+AdaBoost Regressor,Mean,0.15652475842498528
+AdaBoost Regressor,Std,0.07681145747868608
+Elastic Net,0,0.05196152422706632
+Elastic Net,1,0.055677643628300216
+Elastic Net,2,0.05744562646538029
+Elastic Net,3,0.0458257569495584
+Elastic Net,4,0.05196152422706632
+Elastic Net,5,0.05744562646538029
+Elastic Net,6,0.0565685424949238
+Elastic Net,7,0.04898979485566356
+Elastic Net,8,0.058309518948453
+Elastic Net,9,0.05477225575051661
+Elastic Net,Mean,0.053851648071345036
+Elastic Net,Std,0.02
+Lasso Least Angle Regression,0,-0.0
+Lasso Least Angle Regression,1,-0.0
+Lasso Least Angle Regression,2,
+Lasso Least Angle Regression,3,
+Lasso Least Angle Regression,4,-0.0
+Lasso Least Angle Regression,5,-0.0
+Lasso Least Angle Regression,6,-0.0
+Lasso Least Angle Regression,7,
+Lasso Least Angle Regression,8,
+Lasso Least Angle Regression,9,-0.0
+Lasso Least Angle Regression,Mean,
+Lasso Least Angle Regression,Std,0.01
+Lasso Regression,0,-0.0
+Lasso Regression,1,-0.0
+Lasso Regression,2,
+Lasso Regression,3,
+Lasso Regression,4,-0.0
+Lasso Regression,5,-0.0
+Lasso Regression,6,-0.0
+Lasso Regression,7,
+Lasso Regression,8,
+Lasso Regression,9,-0.0
+Lasso Regression,Mean,
+Lasso Regression,Std,0.01
+Dummy Regressor,0,-0.0
+Dummy Regressor,1,-0.0
+Dummy Regressor,2,
+Dummy Regressor,3,
+Dummy Regressor,4,-0.0
+Dummy Regressor,5,-0.0
+Dummy Regressor,6,-0.0
+Dummy Regressor,7,
+Dummy Regressor,8,
+Dummy Regressor,9,-0.0
+Dummy Regressor,Mean,
+Dummy Regressor,Std,0.01
+Extra Trees Regressor,0,
+Extra Trees Regressor,1,
+Extra Trees Regressor,2,
+Extra Trees Regressor,3,
+Extra Trees Regressor,4,
+Extra Trees Regressor,5,
+Extra Trees Regressor,6,
+Extra Trees Regressor,7,
+Extra Trees Regressor,8,
+Extra Trees Regressor,9,
+Extra Trees Regressor,Mean,
+Extra Trees Regressor,Std,0.19697715603592209
+Passive Aggressive Regressor,0,
+Passive Aggressive Regressor,1,
+Passive Aggressive Regressor,2,
+Passive Aggressive Regressor,3,
+Passive Aggressive Regressor,4,
+Passive Aggressive Regressor,5,
+Passive Aggressive Regressor,6,
+Passive Aggressive Regressor,7,
+Passive Aggressive Regressor,8,
+Passive Aggressive Regressor,9,
+Passive Aggressive Regressor,Mean,
+Passive Aggressive Regressor,Std,0.49739320461783554
+Decision Tree Regressor,0,
+Decision Tree Regressor,1,
+Decision Tree Regressor,2,
+Decision Tree Regressor,3,
+Decision Tree Regressor,4,
+Decision Tree Regressor,5,
+Decision Tree Regressor,6,
+Decision Tree Regressor,7,
+Decision Tree Regressor,8,
+Decision Tree Regressor,9,
+Decision Tree Regressor,Mean,
+Decision Tree Regressor,Std,0.20760539492026694
+Least Angle Regression,0,
+Least Angle Regression,1,
+Least Angle Regression,2,
+Least Angle Regression,3,
+Least Angle Regression,4,
+Least Angle Regression,5,
+Least Angle Regression,6,
+Least Angle Regression,7,
+Least Angle Regression,8,
+Least Angle Regression,9,
+Least Angle Regression,Mean,
+Least Angle Regression,Std,1.0

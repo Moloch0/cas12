@@ -1,0 +1,513 @@
+2024-11-01 15:47:53,247:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-11-01 15:47:53,247:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-11-01 15:47:53,247:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-11-01 15:47:53,247:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-11-01 15:47:55,951:INFO:PyCaret RegressionExperiment
+2024-11-01 15:47:55,952:INFO:Logging name: reg-default-name
+2024-11-01 15:47:55,952:INFO:ML Usecase: MLUsecase.REGRESSION
+2024-11-01 15:47:55,952:INFO:version 3.3.2
+2024-11-01 15:47:55,952:INFO:Initializing setup()
+2024-11-01 15:47:55,952:INFO:self.USI: 5f80
+2024-11-01 15:47:55,952:INFO:self._variable_keys: {'_ml_usecase', 'seed', 'exp_name_log', 'gpu_n_jobs_param', 'fold_groups_param', 'logging_param', 'X', 'X_test', 'target_param', 'html_param', 'memory', 'n_jobs_param', 'log_plots_param', 'y', 'idx', 'pipeline', 'transform_target_param', 'X_train', 'USI', 'fold_generator', 'data', '_available_plots', 'gpu_param', 'exp_id', 'y_train', 'y_test', 'fold_shuffle_param'}
+2024-11-01 15:47:55,953:INFO:Checking environment
+2024-11-01 15:47:55,953:INFO:python_version: 3.10.10
+2024-11-01 15:47:55,953:INFO:python_build: ('main', 'Mar 24 2023 20:08:06')
+2024-11-01 15:47:55,953:INFO:machine: x86_64
+2024-11-01 15:47:55,953:INFO:platform: Linux-3.10.0-957.el7.x86_64-x86_64-with-glibc2.17
+2024-11-01 15:47:55,954:INFO:Memory: svmem(total=404964327424, available=327735771136, percent=19.1, used=72269303808, free=320066613248, active=47665442816, inactive=6025183232, buffers=575160320, cached=12053250048, shared=3710640128, slab=2845466624)
+2024-11-01 15:47:55,978:INFO:Physical Core: 48
+2024-11-01 15:47:55,979:INFO:Logical Core: 48
+2024-11-01 15:47:55,979:INFO:Checking libraries
+2024-11-01 15:47:55,979:INFO:System:
+2024-11-01 15:47:55,979:INFO:    python: 3.10.10 | packaged by conda-forge | (main, Mar 24 2023, 20:08:06) [GCC 11.3.0]
+2024-11-01 15:47:55,979:INFO:executable: /public/home/luoliheng/miniconda3/envs/py1/bin/python
+2024-11-01 15:47:55,979:INFO:   machine: Linux-3.10.0-957.el7.x86_64-x86_64-with-glibc2.17
+2024-11-01 15:47:55,979:INFO:PyCaret required dependencies:
+2024-11-01 15:47:55,984:INFO:                 pip: 24.2
+2024-11-01 15:47:55,984:INFO:          setuptools: 71.0.1
+2024-11-01 15:47:55,984:INFO:             pycaret: 3.3.2
+2024-11-01 15:47:55,984:INFO:             IPython: 8.25.0
+2024-11-01 15:47:55,984:INFO:          ipywidgets: 8.1.3
+2024-11-01 15:47:55,984:INFO:                tqdm: 4.66.5
+2024-11-01 15:47:55,984:INFO:               numpy: 1.26.4
+2024-11-01 15:47:55,984:INFO:              pandas: 1.3.5
+2024-11-01 15:47:55,984:INFO:              jinja2: 3.1.3
+2024-11-01 15:47:55,984:INFO:               scipy: 1.11.4
+2024-11-01 15:47:55,985:INFO:              joblib: 1.3.2
+2024-11-01 15:47:55,985:INFO:             sklearn: 1.4.2
+2024-11-01 15:47:55,985:INFO:                pyod: 1.1.3
+2024-11-01 15:47:55,985:INFO:            imblearn: 0.12.0
+2024-11-01 15:47:55,985:INFO:   category_encoders: 2.6.3
+2024-11-01 15:47:55,985:INFO:            lightgbm: 3.3.5
+2024-11-01 15:47:55,985:INFO:               numba: 0.59.1
+2024-11-01 15:47:55,985:INFO:            requests: 2.32.2
+2024-11-01 15:47:55,985:INFO:          matplotlib: 3.9.2
+2024-11-01 15:47:55,985:INFO:          scikitplot: 0.3.7
+2024-11-01 15:47:55,985:INFO:         yellowbrick: 1.5
+2024-11-01 15:47:55,985:INFO:              plotly: 5.22.0
+2024-11-01 15:47:55,986:INFO:    plotly-resampler: Not installed
+2024-11-01 15:47:55,986:INFO:             kaleido: 0.2.1
+2024-11-01 15:47:55,986:INFO:           schemdraw: 0.15
+2024-11-01 15:47:55,986:INFO:         statsmodels: 0.14.2
+2024-11-01 15:47:55,986:INFO:              sktime: 0.26.0
+2024-11-01 15:47:55,986:INFO:               tbats: 1.1.3
+2024-11-01 15:47:55,986:INFO:            pmdarima: 2.0.4
+2024-11-01 15:47:55,986:INFO:              psutil: 5.9.0
+2024-11-01 15:47:55,986:INFO:          markupsafe: 2.1.5
+2024-11-01 15:47:55,986:INFO:             pickle5: Not installed
+2024-11-01 15:47:55,986:INFO:         cloudpickle: 2.2.1
+2024-11-01 15:47:55,986:INFO:         deprecation: 2.1.0
+2024-11-01 15:47:55,987:INFO:              xxhash: 2.0.2
+2024-11-01 15:47:55,987:INFO:           wurlitzer: 3.0.3
+2024-11-01 15:47:55,987:INFO:PyCaret optional dependencies:
+2024-11-01 15:48:02,825:INFO:                shap: 0.46.0
+2024-11-01 15:48:02,825:INFO:           interpret: 0.5.0
+2024-11-01 15:48:02,825:INFO:                umap: 0.5.3
+2024-11-01 15:48:02,825:INFO:     ydata_profiling: 4.8.3
+2024-11-01 15:48:02,825:INFO:  explainerdashboard: 0.4.5
+2024-11-01 15:48:02,825:INFO:             autoviz: Not installed
+2024-11-01 15:48:02,825:INFO:           fairlearn: 0.10.0
+2024-11-01 15:48:02,825:INFO:          deepchecks: 0.18.1
+2024-11-01 15:48:02,826:INFO:             xgboost: 1.7.6
+2024-11-01 15:48:02,826:INFO:            catboost: 1.2.3
+2024-11-01 15:48:02,826:INFO:              kmodes: 0.12.2
+2024-11-01 15:48:02,826:INFO:             mlxtend: 0.23.1
+2024-11-01 15:48:02,826:INFO:       statsforecast: 1.4.0
+2024-11-01 15:48:02,826:INFO:        tune_sklearn: 0.4.6
+2024-11-01 15:48:02,826:INFO:                 ray: 2.6.3
+2024-11-01 15:48:02,826:INFO:            hyperopt: 0.1.2
+2024-11-01 15:48:02,826:INFO:              optuna: 4.0.0
+2024-11-01 15:48:02,826:INFO:               skopt: 0.9.0
+2024-11-01 15:48:02,826:INFO:              mlflow: 2.11.1
+2024-11-01 15:48:02,826:INFO:              gradio: 3.50.2
+2024-11-01 15:48:02,827:INFO:             fastapi: 0.103.0
+2024-11-01 15:48:02,827:INFO:             uvicorn: 0.20.0
+2024-11-01 15:48:02,827:INFO:              m2cgen: 0.10.0
+2024-11-01 15:48:02,827:INFO:           evidently: 0.2.8
+2024-11-01 15:48:02,827:INFO:               fugue: 0.8.6
+2024-11-01 15:48:02,827:INFO:           streamlit: 1.32.1
+2024-11-01 15:48:02,827:INFO:             prophet: Not installed
+2024-11-01 15:48:02,827:INFO:None
+2024-11-01 15:48:02,827:INFO:Set up data.
+2024-11-01 15:48:03,054:INFO:Set up folding strategy.
+2024-11-01 15:48:03,055:INFO:Set up train/test split.
+2024-11-01 15:48:03,304:INFO:Set up index.
+2024-11-01 15:48:03,305:INFO:Assigning column types.
+2024-11-01 15:48:03,382:INFO:Engine successfully changes for model 'lr' to 'sklearn'.
+2024-11-01 15:48:03,382:INFO:Engine for model 'lasso' has not been set explicitly, hence returning None.
+2024-11-01 15:48:03,386:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2024-11-01 15:48:03,390:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2024-11-01 15:48:03,513:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-01 15:48:03,554:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2024-11-01 15:48:03,554:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-01 15:48:06,673:WARNING:/public/home/luoliheng/miniconda3/envs/py1/lib/python3.10/site-packages/dask/dataframe/_pyarrow_compat.py:17: FutureWarning: Minimal version of pyarrow will soon be increased to 14.0.1. You are using 11.0.0. Please consider upgrading.
+  warnings.warn(
+
+2024-11-01 15:48:09,177:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-01 15:48:09,349:INFO:Engine for model 'lasso' has not been set explicitly, hence returning None.
+2024-11-01 15:48:09,365:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2024-11-01 15:48:09,380:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2024-11-01 15:48:09,716:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-01 15:48:09,756:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2024-11-01 15:48:09,756:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-01 15:48:09,759:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-01 15:48:09,759:INFO:Engine successfully changes for model 'lasso' to 'sklearn'.
+2024-11-01 15:48:09,763:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2024-11-01 15:48:09,767:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2024-11-01 15:48:09,886:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-01 15:48:09,926:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2024-11-01 15:48:09,927:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-01 15:48:09,929:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-01 15:48:09,934:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2024-11-01 15:48:09,938:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2024-11-01 15:48:10,058:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-01 15:48:10,098:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2024-11-01 15:48:10,098:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-01 15:48:10,101:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-01 15:48:10,101:INFO:Engine successfully changes for model 'ridge' to 'sklearn'.
+2024-11-01 15:48:10,110:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2024-11-01 15:48:10,231:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-01 15:48:10,271:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2024-11-01 15:48:10,272:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-01 15:48:10,274:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-01 15:48:10,283:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2024-11-01 15:48:10,403:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-01 15:48:10,443:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2024-11-01 15:48:10,444:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-01 15:48:10,446:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-01 15:48:10,447:INFO:Engine successfully changes for model 'en' to 'sklearn'.
+2024-11-01 15:48:10,576:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-01 15:48:10,616:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2024-11-01 15:48:10,617:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-01 15:48:10,619:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-01 15:48:10,747:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-01 15:48:10,788:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2024-11-01 15:48:10,789:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-01 15:48:10,791:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-01 15:48:10,792:INFO:Engine successfully changes for model 'knn' to 'sklearn'.
+2024-11-01 15:48:10,919:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-01 15:48:10,960:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-01 15:48:10,962:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-01 15:48:11,091:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-01 15:48:11,131:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-01 15:48:11,133:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-01 15:48:11,134:INFO:Engine successfully changes for model 'svm' to 'sklearn'.
+2024-11-01 15:48:11,461:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-01 15:48:11,463:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-01 15:48:11,633:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-01 15:48:11,635:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-01 15:48:11,652:INFO:Preparing preprocessing pipeline...
+2024-11-01 15:48:11,652:INFO:Set up simple imputation.
+2024-11-01 15:48:11,663:INFO:Set up column name cleaning.
+2024-11-01 15:48:11,911:INFO:Finished creating preprocessing pipeline.
+2024-11-01 15:48:11,919:INFO:Pipeline: Pipeline(memory=FastMemory(location=/tmp/joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['pam_A_1', 'pam_T_1', 'pam_C_1',
+                                             'pam_G_1', 'pam_A_2', 'pam_T_2',
+                                             'pam_C_2', 'pam_G_2', 'pam_A_3',
+                                             'pam_T_3', 'pam_C_3', 'pam_G_3',
+                                             'pam_A_4', 'pam_T_4', 'pam_C_4',
+                                             'pam_G_4', 'target_A_1',
+                                             'target_T_1', 'target_C_1',
+                                             'target_G_1', 'target_A_2',
+                                             'target_T_2', 'target_C_2',
+                                             'target_G_2', 'target_A_3',
+                                             'target_T_3', 'target_C_3',
+                                             'target_G_3', 'target_A_4',
+                                             'target_T_4', ...],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames()))])
+2024-11-01 15:48:11,919:INFO:Creating final display dataframe.
+2024-11-01 15:48:13,069:INFO:Setup _display_container:                     Description             Value
+0                    Session id               123
+1                        Target        efficiency
+2                   Target type        Regression
+3           Original data shape       (4659, 552)
+4        Transformed data shape       (4659, 552)
+5   Transformed train set shape       (3727, 552)
+6    Transformed test set shape        (932, 552)
+7              Numeric features               551
+8                    Preprocess              True
+9               Imputation type            simple
+10           Numeric imputation              mean
+11       Categorical imputation              mode
+12               Fold Generator             KFold
+13                  Fold Number                10
+14                     CPU Jobs                 8
+15                      Use GPU             False
+16               Log Experiment             False
+17              Experiment Name  reg-default-name
+18                          USI              5f80
+2024-11-01 15:48:13,238:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-01 15:48:13,240:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-01 15:48:13,411:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-01 15:48:13,414:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-01 15:48:13,415:INFO:setup() successfully completed in 17.47s...............
+2024-11-01 15:48:13,448:INFO:Initializing create_model()
+2024-11-01 15:48:13,448:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x2adc3d37ab00>, estimator=catboost, fold=None, round=4, cross_validation=True, predict=True, fit_kwargs=None, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=True, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2024-11-01 15:48:13,448:INFO:Checking exceptions
+2024-11-01 15:48:13,451:INFO:Importing libraries
+2024-11-01 15:48:13,451:INFO:Copying training dataset
+2024-11-01 15:48:13,548:INFO:Defining folds
+2024-11-01 15:48:13,548:INFO:Declaring metric variables
+2024-11-01 15:48:13,548:INFO:Importing untrained model
+2024-11-01 15:48:13,549:INFO:CatBoost Regressor Imported successfully
+2024-11-01 15:48:13,549:INFO:Starting cross validation
+2024-11-01 15:48:13,564:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=8
+2024-11-01 15:48:43,484:INFO:Calculating mean and std
+2024-11-01 15:48:43,486:INFO:Creating metrics dataframe
+2024-11-01 15:48:43,492:INFO:Finalizing model
+2024-11-01 15:48:46,827:INFO:Uploading results into container
+2024-11-01 15:48:46,828:INFO:Uploading model into container now
+2024-11-01 15:48:46,828:INFO:_master_model_container: 1
+2024-11-01 15:48:46,828:INFO:_display_container: 2
+2024-11-01 15:48:46,828:INFO:<catboost.core.CatBoostRegressor object at 0x2adc4cb2fd60>
+2024-11-01 15:48:46,828:INFO:create_model() successfully completed......................................
+2024-11-01 15:48:47,030:INFO:Initializing save_model()
+2024-11-01 15:48:47,030:INFO:save_model(model=<catboost.core.CatBoostRegressor object at 0x2adc4cb2fd60>, model_name=catboost, prep_pipe_=Pipeline(memory=FastMemory(location=/tmp/joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['pam_A_1', 'pam_T_1', 'pam_C_1',
+                                             'pam_G_1', 'pam_A_2', 'pam_T_2',
+                                             'pam_C_2', 'pam_G_2', 'pam_A_3',
+                                             'pam_T_3', 'pam_C_3', 'pam_G_3',
+                                             'pam_A_4', 'pam_T_4', 'pam_C_4',
+                                             'pam_G_4', 'target_A_1',
+                                             'target_T_1', 'target_C_1',
+                                             'target_G_1', 'target_A_2',
+                                             'target_T_2', 'target_C_2',
+                                             'target_G_2', 'target_A_3',
+                                             'target_T_3', 'target_C_3',
+                                             'target_G_3', 'target_A_4',
+                                             'target_T_4', ...],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames()))]), verbose=True, use_case=MLUsecase.REGRESSION, kwargs={})
+2024-11-01 15:48:47,030:INFO:Adding model into prep_pipe
+2024-11-01 15:48:47,049:INFO:catboost.pkl saved in current working directory
+2024-11-01 15:48:47,056:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['pam_A_1', 'pam_T_1', 'pam_C_1',
+                                             'pam_G_1', 'pam_A_2', 'pam_T_2',
+                                             'pam_C_2', 'pam_G_2', 'pam_A_3',
+                                             'pam_T_3', 'pam_C_3', 'pam_G_3',
+                                             'pam_A_4', 'pam_T_4', 'pam_C_4',
+                                             'pam_G_4', 'target_A_1',
+                                             'target_T_1', 'target_C_1',
+                                             'target_G_1', 'target_A_2',
+                                             'target_T_2', 'target_C_2',
+                                             'targ...
+                                             'target_T_3', 'target_C_3',
+                                             'target_G_3', 'target_A_4',
+                                             'target_T_4', ...],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames())),
+                ('trained_model',
+                 <catboost.core.CatBoostRegressor object at 0x2adc4cb2fd60>)])
+2024-11-01 15:48:47,056:INFO:save_model() successfully completed......................................
+2024-11-01 15:48:47,291:INFO:Initializing load_model()
+2024-11-01 15:48:47,292:INFO:load_model(model_name=catboost, platform=None, authentication=None, verbose=True)
+2024-11-01 15:48:47,353:INFO:Initializing interpret_model()
+2024-11-01 15:48:47,353:INFO:interpret_model(estimator=<catboost.core.CatBoostRegressor object at 0x2adc37ac9360>, use_train_data=False, X_new_sample=None, y_new_sample=None, feature=None, kwargs={}, observation=None, plot=summary, save=../../../04_files/02_fe/SpaCas12f1/figs, self=<pycaret.regression.oop.RegressionExperiment object at 0x2adc3d37ab00>)
+2024-11-01 15:48:47,353:INFO:Checking exceptions
+2024-11-01 15:48:47,354:INFO:Soft dependency imported: shap: 0.46.0
+2024-11-01 15:48:49,928:INFO:plot type: summary
+2024-11-01 15:48:49,928:INFO:Creating TreeExplainer
+2024-11-01 15:48:50,210:INFO:Compiling shap values
+2024-11-01 15:48:50,837:INFO:Saving '../../../04_files/02_fe/SpaCas12f1/figs/SHAP summary.png'
+2024-11-01 15:48:51,348:INFO:Visual Rendered Successfully
+2024-11-01 15:48:51,348:INFO:interpret_model() successfully completed......................................
+2024-11-07 12:40:25,305:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-11-07 12:40:25,307:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-11-07 12:40:25,307:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-11-07 12:40:25,307:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2024-11-07 12:40:27,305:INFO:PyCaret RegressionExperiment
+2024-11-07 12:40:27,306:INFO:Logging name: reg-default-name
+2024-11-07 12:40:27,306:INFO:ML Usecase: MLUsecase.REGRESSION
+2024-11-07 12:40:27,306:INFO:version 3.3.2
+2024-11-07 12:40:27,306:INFO:Initializing setup()
+2024-11-07 12:40:27,306:INFO:self.USI: 91ed
+2024-11-07 12:40:27,306:INFO:self._variable_keys: {'_ml_usecase', 'gpu_n_jobs_param', 'X_train', 'seed', 'exp_id', 'target_param', 'USI', 'logging_param', 'gpu_param', 'n_jobs_param', 'X', 'idx', 'fold_shuffle_param', 'data', 'html_param', 'pipeline', 'fold_generator', 'log_plots_param', 'fold_groups_param', 'exp_name_log', 'X_test', 'y', 'transform_target_param', 'y_test', '_available_plots', 'memory', 'y_train'}
+2024-11-07 12:40:27,306:INFO:Checking environment
+2024-11-07 12:40:27,306:INFO:python_version: 3.10.10
+2024-11-07 12:40:27,307:INFO:python_build: ('main', 'Mar 24 2023 20:08:06')
+2024-11-07 12:40:27,307:INFO:machine: x86_64
+2024-11-07 12:40:27,307:INFO:platform: Linux-3.10.0-957.el7.x86_64-x86_64-with-glibc2.17
+2024-11-07 12:40:27,308:INFO:Memory: svmem(total=404964327424, available=320022306816, percent=21.0, used=79907016704, free=305795403776, active=60097568768, inactive=7796391936, buffers=575381504, cached=18686525440, shared=3786366976, slab=2787405824)
+2024-11-07 12:40:27,329:INFO:Physical Core: 48
+2024-11-07 12:40:27,329:INFO:Logical Core: 48
+2024-11-07 12:40:27,329:INFO:Checking libraries
+2024-11-07 12:40:27,329:INFO:System:
+2024-11-07 12:40:27,330:INFO:    python: 3.10.10 | packaged by conda-forge | (main, Mar 24 2023, 20:08:06) [GCC 11.3.0]
+2024-11-07 12:40:27,330:INFO:executable: /public/home/luoliheng/miniconda3/envs/py1/bin/python
+2024-11-07 12:40:27,330:INFO:   machine: Linux-3.10.0-957.el7.x86_64-x86_64-with-glibc2.17
+2024-11-07 12:40:27,330:INFO:PyCaret required dependencies:
+2024-11-07 12:40:27,334:INFO:                 pip: 24.3.1
+2024-11-07 12:40:27,334:INFO:          setuptools: 71.0.1
+2024-11-07 12:40:27,334:INFO:             pycaret: 3.3.2
+2024-11-07 12:40:27,334:INFO:             IPython: 8.25.0
+2024-11-07 12:40:27,334:INFO:          ipywidgets: 8.1.3
+2024-11-07 12:40:27,334:INFO:                tqdm: 4.66.5
+2024-11-07 12:40:27,334:INFO:               numpy: 1.26.4
+2024-11-07 12:40:27,334:INFO:              pandas: 1.3.5
+2024-11-07 12:40:27,334:INFO:              jinja2: 3.1.3
+2024-11-07 12:40:27,334:INFO:               scipy: 1.11.4
+2024-11-07 12:40:27,335:INFO:              joblib: 1.3.2
+2024-11-07 12:40:27,335:INFO:             sklearn: 1.4.2
+2024-11-07 12:40:27,335:INFO:                pyod: 1.1.3
+2024-11-07 12:40:27,335:INFO:            imblearn: 0.12.0
+2024-11-07 12:40:27,335:INFO:   category_encoders: 2.6.3
+2024-11-07 12:40:27,335:INFO:            lightgbm: 3.3.5
+2024-11-07 12:40:27,335:INFO:               numba: 0.59.1
+2024-11-07 12:40:27,335:INFO:            requests: 2.32.2
+2024-11-07 12:40:27,335:INFO:          matplotlib: 3.9.2
+2024-11-07 12:40:27,335:INFO:          scikitplot: 0.3.7
+2024-11-07 12:40:27,335:INFO:         yellowbrick: 1.5
+2024-11-07 12:40:27,335:INFO:              plotly: 5.22.0
+2024-11-07 12:40:27,335:INFO:    plotly-resampler: Not installed
+2024-11-07 12:40:27,335:INFO:             kaleido: 0.2.1
+2024-11-07 12:40:27,336:INFO:           schemdraw: 0.15
+2024-11-07 12:40:27,336:INFO:         statsmodels: 0.14.2
+2024-11-07 12:40:27,336:INFO:              sktime: 0.26.0
+2024-11-07 12:40:27,336:INFO:               tbats: 1.1.3
+2024-11-07 12:40:27,336:INFO:            pmdarima: 2.0.4
+2024-11-07 12:40:27,336:INFO:              psutil: 5.9.0
+2024-11-07 12:40:27,336:INFO:          markupsafe: 2.1.5
+2024-11-07 12:40:27,336:INFO:             pickle5: Not installed
+2024-11-07 12:40:27,336:INFO:         cloudpickle: 2.2.1
+2024-11-07 12:40:27,336:INFO:         deprecation: 2.1.0
+2024-11-07 12:40:27,336:INFO:              xxhash: 2.0.2
+2024-11-07 12:40:27,336:INFO:           wurlitzer: 3.0.3
+2024-11-07 12:40:27,336:INFO:PyCaret optional dependencies:
+2024-11-07 12:40:36,294:INFO:                shap: 0.46.0
+2024-11-07 12:40:36,294:INFO:           interpret: 0.5.0
+2024-11-07 12:40:36,294:INFO:                umap: 0.5.3
+2024-11-07 12:40:36,294:INFO:     ydata_profiling: 4.8.3
+2024-11-07 12:40:36,294:INFO:  explainerdashboard: 0.4.5
+2024-11-07 12:40:36,294:INFO:             autoviz: Not installed
+2024-11-07 12:40:36,294:INFO:           fairlearn: 0.10.0
+2024-11-07 12:40:36,294:INFO:          deepchecks: 0.18.1
+2024-11-07 12:40:36,294:INFO:             xgboost: 1.7.6
+2024-11-07 12:40:36,294:INFO:            catboost: 1.2.3
+2024-11-07 12:40:36,294:INFO:              kmodes: 0.12.2
+2024-11-07 12:40:36,294:INFO:             mlxtend: 0.23.1
+2024-11-07 12:40:36,294:INFO:       statsforecast: 1.4.0
+2024-11-07 12:40:36,294:INFO:        tune_sklearn: 0.4.6
+2024-11-07 12:40:36,294:INFO:                 ray: 2.6.3
+2024-11-07 12:40:36,295:INFO:            hyperopt: 0.1.2
+2024-11-07 12:40:36,295:INFO:              optuna: 4.0.0
+2024-11-07 12:40:36,295:INFO:               skopt: 0.9.0
+2024-11-07 12:40:36,295:INFO:              mlflow: 2.11.1
+2024-11-07 12:40:36,295:INFO:              gradio: 3.50.2
+2024-11-07 12:40:36,295:INFO:             fastapi: 0.103.0
+2024-11-07 12:40:36,295:INFO:             uvicorn: 0.20.0
+2024-11-07 12:40:36,295:INFO:              m2cgen: 0.10.0
+2024-11-07 12:40:36,295:INFO:           evidently: 0.2.8
+2024-11-07 12:40:36,295:INFO:               fugue: 0.8.6
+2024-11-07 12:40:36,295:INFO:           streamlit: 1.32.1
+2024-11-07 12:40:36,295:INFO:             prophet: Not installed
+2024-11-07 12:40:36,295:INFO:None
+2024-11-07 12:40:36,295:INFO:Set up data.
+2024-11-07 12:40:36,427:INFO:Set up folding strategy.
+2024-11-07 12:40:36,427:INFO:Set up train/test split.
+2024-11-07 12:40:36,687:INFO:Set up index.
+2024-11-07 12:40:36,688:INFO:Assigning column types.
+2024-11-07 12:40:36,762:INFO:Engine successfully changes for model 'lr' to 'sklearn'.
+2024-11-07 12:40:36,763:INFO:Engine for model 'lasso' has not been set explicitly, hence returning None.
+2024-11-07 12:40:36,767:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2024-11-07 12:40:36,771:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2024-11-07 12:40:36,891:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-07 12:40:36,932:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2024-11-07 12:40:36,933:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-07 12:40:40,581:WARNING:/public/home/luoliheng/miniconda3/envs/py1/lib/python3.10/site-packages/dask/dataframe/_pyarrow_compat.py:17: FutureWarning: Minimal version of pyarrow will soon be increased to 14.0.1. You are using 11.0.0. Please consider upgrading.
+  warnings.warn(
+
+2024-11-07 12:40:43,248:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-07 12:40:43,387:INFO:Engine for model 'lasso' has not been set explicitly, hence returning None.
+2024-11-07 12:40:43,403:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2024-11-07 12:40:43,418:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2024-11-07 12:40:43,761:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-07 12:40:43,801:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2024-11-07 12:40:43,802:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-07 12:40:43,804:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-07 12:40:43,805:INFO:Engine successfully changes for model 'lasso' to 'sklearn'.
+2024-11-07 12:40:43,809:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2024-11-07 12:40:43,813:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2024-11-07 12:40:43,933:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-07 12:40:43,974:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2024-11-07 12:40:43,974:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-07 12:40:43,977:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-07 12:40:43,981:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2024-11-07 12:40:43,985:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2024-11-07 12:40:44,106:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-07 12:40:44,146:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2024-11-07 12:40:44,147:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-07 12:40:44,149:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-07 12:40:44,150:INFO:Engine successfully changes for model 'ridge' to 'sklearn'.
+2024-11-07 12:40:44,158:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2024-11-07 12:40:44,278:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-07 12:40:44,317:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2024-11-07 12:40:44,318:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-07 12:40:44,320:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-07 12:40:44,329:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2024-11-07 12:40:44,450:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-07 12:40:44,490:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2024-11-07 12:40:44,490:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-07 12:40:44,493:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-07 12:40:44,493:INFO:Engine successfully changes for model 'en' to 'sklearn'.
+2024-11-07 12:40:44,622:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-07 12:40:44,662:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2024-11-07 12:40:44,662:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-07 12:40:44,665:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-07 12:40:44,793:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-07 12:40:44,833:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2024-11-07 12:40:44,834:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-07 12:40:44,836:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-07 12:40:44,837:INFO:Engine successfully changes for model 'knn' to 'sklearn'.
+2024-11-07 12:40:44,965:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-07 12:40:45,005:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-07 12:40:45,008:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-07 12:40:45,137:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2024-11-07 12:40:45,177:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-07 12:40:45,179:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-07 12:40:45,180:INFO:Engine successfully changes for model 'svm' to 'sklearn'.
+2024-11-07 12:40:45,513:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-07 12:40:45,515:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-07 12:40:45,684:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-07 12:40:45,687:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-07 12:40:45,704:INFO:Preparing preprocessing pipeline...
+2024-11-07 12:40:45,704:INFO:Set up simple imputation.
+2024-11-07 12:40:45,716:INFO:Set up column name cleaning.
+2024-11-07 12:40:45,966:INFO:Finished creating preprocessing pipeline.
+2024-11-07 12:40:45,974:INFO:Pipeline: Pipeline(memory=FastMemory(location=/tmp/joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['pam_A_1', 'pam_T_1', 'pam_C_1',
+                                             'pam_G_1', 'pam_A_2', 'pam_T_2',
+                                             'pam_C_2', 'pam_G_2', 'pam_A_3',
+                                             'pam_T_3', 'pam_C_3', 'pam_G_3',
+                                             'pam_A_4', 'pam_T_4', 'pam_C_4',
+                                             'pam_G_4', 'target_A_1',
+                                             'target_T_1', 'target_C_1',
+                                             'target_G_1', 'target_A_2',
+                                             'target_T_2', 'target_C_2',
+                                             'target_G_2', 'target_A_3',
+                                             'target_T_3', 'target_C_3',
+                                             'target_G_3', 'target_A_4',
+                                             'target_T_4', ...],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames()))])
+2024-11-07 12:40:45,975:INFO:Creating final display dataframe.
+2024-11-07 12:40:47,025:INFO:Setup _display_container:                     Description             Value
+0                    Session id               123
+1                        Target        efficiency
+2                   Target type        Regression
+3           Original data shape       (4659, 552)
+4        Transformed data shape       (4659, 552)
+5   Transformed train set shape       (3727, 552)
+6    Transformed test set shape        (932, 552)
+7              Numeric features               551
+8                    Preprocess              True
+9               Imputation type            simple
+10           Numeric imputation              mean
+11       Categorical imputation              mode
+12               Fold Generator             KFold
+13                  Fold Number                10
+14                     CPU Jobs                 8
+15                      Use GPU             False
+16               Log Experiment             False
+17              Experiment Name  reg-default-name
+18                          USI              91ed
+2024-11-07 12:40:47,193:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-07 12:40:47,195:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-07 12:40:47,363:INFO:Soft dependency imported: xgboost: 1.7.6
+2024-11-07 12:40:47,366:INFO:Soft dependency imported: catboost: 1.2.3
+2024-11-07 12:40:47,367:INFO:setup() successfully completed in 20.06s...............
+2024-11-07 12:40:47,429:INFO:Initializing load_model()
+2024-11-07 12:40:47,429:INFO:load_model(model_name=catboost, platform=None, authentication=None, verbose=True)
+2024-11-07 12:40:47,464:WARNING:/public/home/luoliheng/miniconda3/envs/py1/lib/python3.10/site-packages/pycaret/internal/pipeline.py:148: UserWarning: Version mismatch:
+current: {'deps_info': {'pip': '24.3.1', 'setuptools': '71.0.1', 'pycaret': '3.3.2', 'IPython': '8.25.0', 'ipywidgets': '8.1.3', 'tqdm': '4.66.5', 'numpy': '1.26.4', 'pandas': '1.3.5', 'jinja2': '3.1.3', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.2', 'pyod': '1.1.3', 'imblearn': '0.12.0', 'category_encoders': '2.6.3', 'lightgbm': '3.3.5', 'numba': '0.59.1', 'requests': '2.32.2', 'matplotlib': '3.9.2', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '5.22.0', 'plotly-resampler': 'Not installed', 'kaleido': '0.2.1', 'schemdraw': '0.15', 'statsmodels': '0.14.2', 'sktime': '0.26.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '5.9.0', 'markupsafe': '2.1.5', 'pickle5': 'Not installed', 'cloudpickle': '2.2.1', 'deprecation': '2.1.0', 'xxhash': '2.0.2', 'wurlitzer': '3.0.3'}, 'python': {'version': '3.10.10', 'machine': 'x86_64'}}
+pickle: {'deps_info': {'pip': '24.2', 'setuptools': '71.0.1', 'pycaret': '3.3.2', 'IPython': '8.25.0', 'ipywidgets': '8.1.3', 'tqdm': '4.66.5', 'numpy': '1.26.4', 'pandas': '1.3.5', 'jinja2': '3.1.3', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.2', 'pyod': '1.1.3', 'imblearn': '0.12.0', 'category_encoders': '2.6.3', 'lightgbm': '3.3.5', 'numba': '0.59.1', 'requests': '2.32.2', 'matplotlib': '3.9.2', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '5.22.0', 'plotly-resampler': 'Not installed', 'kaleido': '0.2.1', 'schemdraw': '0.15', 'statsmodels': '0.14.2', 'sktime': '0.26.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '5.9.0', 'markupsafe': '2.1.5', 'pickle5': 'Not installed', 'cloudpickle': '2.2.1', 'deprecation': '2.1.0', 'xxhash': '2.0.2', 'wurlitzer': '3.0.3'}, 'python': {'version': '3.10.10', 'machine': 'x86_64'}}
+  warnings.warn(
+

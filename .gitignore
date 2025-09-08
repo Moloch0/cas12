@@ -1,0 +1,7 @@
+.vscode
+*.ckpt
+*.ckpt.*
+*fold*
+*version*
+__pycache__
+*tif*
